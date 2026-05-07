@@ -1,0 +1,7 @@
+{
+  "/api/generate/route": "app/api/generate/route.js",
+  "/api/preview/video/route": "app/api/preview/video/route.js",
+  "/api/progress/route": "app/api/progress/route.js",
+  "/api/upload/route": "app/api/upload/route.js",
+  "/page": "app/page.js"
+}

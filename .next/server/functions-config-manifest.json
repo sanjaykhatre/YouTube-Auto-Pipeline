@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/generate": {},
+    "/api/preview/thumbnail": {},
+    "/api/preview/video": {},
+    "/api/progress": {},
+    "/api/upload": {}
+  }
+}

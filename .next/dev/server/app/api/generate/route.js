@@ -1,0 +1,11 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/generate/route.js")
+R.c("server/chunks/app_api_generate_route_ts_03-91si._.js")
+R.c("server/chunks/node_modules_next_06_h_53._.js")
+R.c("server/chunks/node_modules_@anthropic-ai_sdk_0v0ggpi._.js")
+R.c("server/chunks/node_modules_axios_lib_0rfsiwx._.js")
+R.c("server/chunks/node_modules_mime-db_0zd5qov._.js")
+R.c("server/chunks/[root-of-the-server]__0g5gi~o._.js")
+R.c("server/chunks/[root-of-the-server]__09oci0g._.js")
+R.c("server/chunks/_next-internal_server_app_api_generate_route_actions_0fw79e2.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/generate/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/generate/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
